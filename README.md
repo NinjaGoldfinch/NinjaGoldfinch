@@ -15,6 +15,12 @@ I'm a programmer from Dunedin, New Zealand. Most of what I build is League of Le
 | [ninja-recorder](https://github.com/NinjaGoldfinch/ninja-recorder) | A lightweight VOD recorder for Windows. Records games automatically, tags the timeline with in-game events, and has a review player built for improving rather than editing. | Rust, Tauri, Svelte 5 |
 | [ninja-recorder-v2-plan](https://github.com/NinjaGoldfinch/ninja-recorder-v2-plan) | The design documents, decision log and measurements behind ninja-recorder v2. | Docs |
 
+### Design
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [ninja-design](https://github.com/NinjaGoldfinch/ninja-design) | The design tokens and written design rules shared by ninjagoldfinch.lol and ninja-recorder: one source for colours, type and spacing, installed as a small package. | Design tokens, CSS, Tailwind 4 |
+
 ### Infrastructure
 
 | Project | What it is | Built with |
