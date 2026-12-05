@@ -12,14 +12,13 @@ I'm a programmer from Dunedin, New Zealand. Most of what I build is League of Le
 | --- | --- | --- |
 | [ninjagoldfinch-lol](https://github.com/NinjaGoldfinch/ninjagoldfinch-lol) | The source for [ninjagoldfinch.lol](https://ninjagoldfinch.lol), a server-rendered stats site with player lookups and champion win rates. | SvelteKit |
 | [riot-proxy](https://github.com/NinjaGoldfinch/riot-proxy) | A single static binary in front of the Riot Games API. Keeps the Riot key off clients, stays inside rate limits, caches, archives matches, crawls the ranked ladder and serves champion analytics. All state lives in one SQLite file. | Rust, SQLite |
-| [ninja-recorder](https://github.com/NinjaGoldfinch/ninja-recorder) | A lightweight VOD recorder for Windows. Records games automatically, tags the timeline with in-game events, and has a review player built for improving rather than editing. | Rust, Tauri, Svelte 5 |
-| [ninja-recorder-v2-plan](https://github.com/NinjaGoldfinch/ninja-recorder-v2-plan) | The design documents, decision log and measurements behind ninja-recorder v2. | Docs |
+| [kage-recorder](https://github.com/NinjaGoldfinch/kage-recorder) | The recorder of Kage, and the successor to ninja-recorder: a Windows app that records games automatically, tags the timeline with in-game events, and has a review player built for improving rather than editing. In development; no release yet. | Rust, Tauri, Svelte 5 |
 
 ### Design
 
 | Project | What it is | Built with |
 | --- | --- | --- |
-| [ninja-design](https://github.com/NinjaGoldfinch/ninja-design) | The design tokens and written design rules shared by ninjagoldfinch.lol and ninja-recorder: one source for colours, type and spacing, installed as a small package. | Design tokens, CSS, Tailwind 4 |
+| [ninja-design](https://github.com/NinjaGoldfinch/ninja-design) | The design tokens and written design rules for ninjagoldfinch.lol and kage-recorder: one source for colours, type and spacing, installed as a small package. | Design tokens, CSS, Tailwind 4 |
 
 ### Infrastructure
 
@@ -39,6 +38,8 @@ I'm a programmer from Dunedin, New Zealand. Most of what I build is League of Le
 ### Archive
 
 - [riot-proxy-deprecated](https://github.com/NinjaGoldfinch/riot-proxy-deprecated): riot-proxy v1 (Fastify, Redis, Postgres, BullMQ), replaced by the Rust rewrite.
+- [ninja-recorder](https://github.com/NinjaGoldfinch/ninja-recorder): the recorder kage-recorder was seeded from. Its releases stay available under GPL-2.0.
+- [ninja-recorder-v2-plan](https://github.com/NinjaGoldfinch/ninja-recorder-v2-plan): the design documents, decision log and measurements behind ninja-recorder v2.
 - [ninja-recorder-deprecated](https://github.com/NinjaGoldfinch/ninja-recorder-deprecated): the original ninja-recorder repository, kept for history.
 - [libobs-recorder](https://github.com/NinjaGoldfinch/libobs-recorder): my fork of the capture library ninja-recorder v1 used.
 
